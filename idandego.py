@@ -23,6 +23,7 @@ client = discord.Client(intents=intents)
     "거미집 검지 아비  이상": "img/The_Index Yi_Sang.png",
     "병아리반 이상" : "img/april fool yisang.png",
     "LCE E.G.O::차원찢개 이상" : "img/LCE_E.G.O_Dimension_Shredder_Yi_Sang_Full_Uptied.png",
+    "오트쿠튀르::르누아르 B3F 건조장 이상" : "img/Haute_Couture_Le_Noir_B3F_Drying_Room_Yi_Sang_Full_Uptied.png",
     "LCB 수감자 파우스트": "img/LCB Faust.png",
     "W사 2등급 정리 요원 파우스트": "img/W corp faust.png",
     "살아남은 로보토미 직원 파우스트": "img/Lobotomy_Corp Faust.png",
@@ -212,6 +213,7 @@ client = discord.Client(intents=intents)
     "LCE E.G.O::AEDD 그레고르": "img/LCE_E.G.O_AEDD_Gregor_Full_Uptied.png",
     "펭귄반 그레고르" : "img/april fool gregor.png",
     "새벽 사무소 대표 그레고르" : "img/Dawn_Office_Rep_Gregor_Full_Uptied.png",
+    "오트쿠튀르::르루주 B2F 타래둥지 그레고르" : "img/Haute_Couture_Le_Rouge_B2F_Skein_Nest_Gregor_Full_Uptied.png",
     "티라노반 베르길리우스" : "img/april fool red eye.png",
     "봉이 유리" : "img/yuri.png",
 }
@@ -337,9 +339,8 @@ client = discord.Client(intents=intents)
 }
 
 test = {
-    "쐐기 사무소 대표 오티스" : "img/Wedge_Office_Rep_Outis_Full_Uptied.png",
-    "쐐기 사무소 해결사 돈키호테, 싱클레어" : "img/Wedge_Office_Fixer_Don_Quixote_Full_Uptied.png",
-    "눈물로 벼려낸 검 홍루" : "img/The_Sword_Sharpened_with_Tears_Hong_Lu.png",
+    "오트쿠튀르::르루주 B2F 타래둥지 그레고르" : "img/Haute_Couture_Le_Rouge_B2F_Skein_Nest_Gregor_Full_Uptied.png",
+    "오트쿠튀르::르누아르 B3F 건조장 이상" : "img/Haute_Couture_Le_Noir_B3F_Drying_Room_Yi_Sang_Full_Uptied.png",
 }
 
 # Discord 클라이언트 객체 생성
