@@ -91,6 +91,7 @@ client = discord.Client(intents=intents)
     "로보토미 E.G.O::호넷【변조】뫼르소": "img/Lobotomy_E.G.O_Hornet_Alteration_Meursault_Full_Uptied.png",
     "펭귄반 뫼르소" : "img/april fool mer.png",
     "약지 야수파 스튜던트 뫼르소" : "img/The_Ring_Fauvist_Student_Meursault_Full_Uptied.png",
+    "흑수 - 사 필두 뫼르소" : "img/Heishou_Pack_-_Si_Branch_Adept_Meursault_Full_Uptied.png",
     "LCB 수감자 홍루": "img/LCB_Sinner_Hong_Lu_Full.png",
     "흑운회 와카슈 홍루": "img/Kurokumo_Clan_Wakashu_Hong_Lu_Full_Uptied.png",
     "남부 리우 협회 5과 홍루": "img/Liu_Assoc._South_Section_5_Hong_Lu_Full_Uptied.png",
@@ -179,6 +180,7 @@ client = discord.Client(intents=intents)
     "거미집 소지 제자 싱클레어": "img/The_House_of_Spiders_The_Pinky_Apprentice_Sinclair_Full_Uptied.png",
     "병아리반 싱클레어" : "img/april fool sincl.png",
     "오트쿠튀르::르루주 붉은 신 싱클레어" : "img/Haute_Couture_The_Crimson_God_of_Le_Rouge_Sinclair_Full_Uptied.png",
+    "취수야객 싱클레어" : "img/Night_Drifter_of_the_Drunken_Palm_Sinclair_Full_Uptied.png",
     "LCB 수감자 오티스": "img/LCB_Sinner_Outis_Full.png",
     "검계 살수 오티스": "img/Blade_Lineage_Salsu_Outis_Full_Uptied.png",
     "G사 부장 오티스": "img/G_Corp._Head_Manager_Outis_Full_Uptied.png",
@@ -298,6 +300,7 @@ client = discord.Client(intents=intents)
     "크리스마스 악몽 이스마엘" : "img/Christmas_Nightmare_Ishmael.png",
     "파도의 만가" : "img/Tidal_Elegy_Ishmael.png",
     "맹목 이스마엘" : "img/Blind_Obsession_Ishmael.png",
+    "오혈읍루 [汚血泣淚] 이스마엘" : "img/Tears_of_the_Tarnished_Blood_汚血泣淚_Ishmael.png",
     "던져지는 것 로쟈" : "img/What_is_Cast_Rodion.png",
     "얼음다리 로쟈" : "img/Rime_Shank_Rodion.png",
     "들끓는 부식 로쟈" : "img/Effervescent_Corrosion_Rodion.png",
@@ -339,8 +342,9 @@ client = discord.Client(intents=intents)
 }
 
 test = {
-    "오트쿠튀르::르루주 B2F 타래둥지 그레고르" : "img/Haute_Couture_Le_Rouge_B2F_Skein_Nest_Gregor_Full_Uptied.png",
-    "오트쿠튀르::르누아르 B3F 건조장 이상" : "img/Haute_Couture_Le_Noir_B3F_Drying_Room_Yi_Sang_Full_Uptied.png",
+    "흑수 - 사 필두 뫼르소" : "img/Heishou_Pack_-_Si_Branch_Adept_Meursault_Full_Uptied.png",
+    "취수야객 싱클레어" : "img/Night_Drifter_of_the_Drunken_Palm_Sinclair_Full_Uptied.png",
+    "오혈읍루 [汚血泣淚] 이스마엘" : "img/Tears_of_the_Tarnished_Blood_汚血泣淚_Ishmael.png",
 }
 
 # Discord 클라이언트 객체 생성
