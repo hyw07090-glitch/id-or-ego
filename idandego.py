@@ -1,8 +1,12 @@
 import discord
 import random
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
 intents = discord.Intents.default()
-intents.message_content = True 
+intents.message_content = True
 client = discord.Client(intents=intents)
 
 인격목록 = {
