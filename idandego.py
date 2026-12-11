@@ -394,4 +394,9 @@ async def on_message(message):
         await message.reply(f"🎲 룰렛 결과!\n👉 **{선택}**", file=file,
         mention_author=False)
 
-client.run(os.getenv("TOKEN"))
+TOKEN = os.getenv("TOKEN")
+
+if TOKEN is None:
+    raise ValueError("TOKEN을 찾을 수 없습니다!")
+
+client.run(TOKEN)
